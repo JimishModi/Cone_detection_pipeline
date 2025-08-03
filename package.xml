@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>cone_detection</name>
+  <version>1.0.0</version>
+  <description>Simple cone detection with classification</description>
+  <maintainer email="jimishmodi09@gmail.com">jimish</maintainer>
+  <license>Apache-2.0</license>
+
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>visualization_msgs</depend>
+  <depend>std_msgs</depend>
+  <exec_depend>ros2_numpy</exec_depend>
+  <exec_depend>scikit-learn</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

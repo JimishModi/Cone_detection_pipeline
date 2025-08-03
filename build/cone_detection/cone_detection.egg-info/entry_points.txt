@@ -1,0 +1,5 @@
+[console_scripts]
+cone_detector_node = cone_detection.cone_detector_node:main
+train_model = cone_detection.train_classifier:main
+training_extractor = cone_detection.training_data_extractor:main
+

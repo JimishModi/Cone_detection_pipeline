@@ -1,0 +1,26 @@
+[0.482s] Invoking command in '/home/jimish/ros2_ws/src/cone_detection': PYTHONPATH=/home/jimish/ros2_ws/src/cone_detection/build/cone_detection/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jimish/ros2_ws/src/cone_detection/install/cone_detection/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/cone_detection build --build-base /home/jimish/ros2_ws/src/cone_detection/build/cone_detection/build install --record /home/jimish/ros2_ws/src/cone_detection/build/cone_detection/install.log --single-version-externally-managed install_data
+[0.658s] running egg_info
+[0.659s] writing build/cone_detection/cone_detection.egg-info/PKG-INFO
+[0.659s] writing dependency_links to build/cone_detection/cone_detection.egg-info/dependency_links.txt
+[0.659s] writing entry points to build/cone_detection/cone_detection.egg-info/entry_points.txt
+[0.659s] writing requirements to build/cone_detection/cone_detection.egg-info/requires.txt
+[0.659s] writing top-level names to build/cone_detection/cone_detection.egg-info/top_level.txt
+[0.662s] reading manifest file 'build/cone_detection/cone_detection.egg-info/SOURCES.txt'
+[0.663s] writing manifest file 'build/cone_detection/cone_detection.egg-info/SOURCES.txt'
+[0.663s] running build
+[0.663s] running build_py
+[0.663s] copying cone_detection/train_classifier.py -> /home/jimish/ros2_ws/src/cone_detection/build/cone_detection/build/lib/cone_detection
+[0.663s] running install
+[0.663s] running install_lib
+[0.664s] copying /home/jimish/ros2_ws/src/cone_detection/build/cone_detection/build/lib/cone_detection/train_classifier.py -> /home/jimish/ros2_ws/src/cone_detection/install/cone_detection/lib/python3.10/site-packages/cone_detection
+[0.664s] byte-compiling /home/jimish/ros2_ws/src/cone_detection/install/cone_detection/lib/python3.10/site-packages/cone_detection/train_classifier.py to train_classifier.cpython-310.pyc
+[0.665s] running install_data
+[0.665s] running install_egg_info
+[0.667s] removing '/home/jimish/ros2_ws/src/cone_detection/install/cone_detection/lib/python3.10/site-packages/cone_detection-1.0.0-py3.10.egg-info' (and everything under it)
+[0.667s] Copying build/cone_detection/cone_detection.egg-info to /home/jimish/ros2_ws/src/cone_detection/install/cone_detection/lib/python3.10/site-packages/cone_detection-1.0.0-py3.10.egg-info
+[0.667s] running install_scripts
+[0.681s] Installing cone_detector_node script to /home/jimish/ros2_ws/src/cone_detection/install/cone_detection/lib/cone_detection
+[0.681s] Installing train_model script to /home/jimish/ros2_ws/src/cone_detection/install/cone_detection/lib/cone_detection
+[0.681s] Installing training_extractor script to /home/jimish/ros2_ws/src/cone_detection/install/cone_detection/lib/cone_detection
+[0.682s] writing list of installed files to '/home/jimish/ros2_ws/src/cone_detection/build/cone_detection/install.log'
+[0.696s] Invoked command in '/home/jimish/ros2_ws/src/cone_detection' returned '0': PYTHONPATH=/home/jimish/ros2_ws/src/cone_detection/build/cone_detection/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jimish/ros2_ws/src/cone_detection/install/cone_detection/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/cone_detection build --build-base /home/jimish/ros2_ws/src/cone_detection/build/cone_detection/build install --record /home/jimish/ros2_ws/src/cone_detection/build/cone_detection/install.log --single-version-externally-managed install_data

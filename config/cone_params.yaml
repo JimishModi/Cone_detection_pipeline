@@ -1,0 +1,26 @@
+cone_detector_node:
+  ros__parameters:
+    # Clustering parameters
+    eps: 0.3
+    min_samples: 4
+    
+    # Filtering parameters
+    max_distance: 30.0
+    min_height: 0.05
+    max_height: 1.0
+    min_intensity: 2.0
+    
+    # Cone validation
+    min_cone_height: 0.1
+    max_cone_height: 0.6
+    max_cluster_radius: 0.5
+    
+    # Classification
+    n_bins: 32
+    model_path: "models/cone_classifier.joblib"
+    scaler_path: "models/cone_scaler.joblib"
+    
+    # Topics
+    input_topic: "/carmaker/pointcloud"
+    marker_topic: "cone_markers"
+    detection_topic: "cone_detections"
